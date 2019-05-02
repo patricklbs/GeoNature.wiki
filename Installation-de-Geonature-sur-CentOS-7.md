@@ -134,11 +134,13 @@ gdal-python gdal-libs gdal-devel
 ```
 
 
+
+# Installation de Geonature
+
 ```console
 	$sudo yum install wget unzip -y
 ```
 
-# Installation de Geonature
 
 ```console
 	geonuser$
