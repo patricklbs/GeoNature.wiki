@@ -10,7 +10,7 @@
 
 # Préparation de l'environnament
 
-```bash
+```console
 	useradd geonuser
 	yum install httpd -y
 	usermod -g apache geonuser
