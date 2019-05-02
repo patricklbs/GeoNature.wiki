@@ -86,9 +86,9 @@ gdal-python gdal-libs gdal-devel
 	$sudo vi /var/lib/pgsql/11/data/postgresql.conf
 ```
 
-	# - Connection Settings -
-	
+
 ```console
+	# - Connection Settings -
 	listen_addresses = '*'          # what IP address(es) to listen on;
 ```
 
