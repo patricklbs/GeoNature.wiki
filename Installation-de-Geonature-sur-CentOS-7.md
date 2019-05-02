@@ -1,20 +1,20 @@
 
 
-```bash
-	systemctl disable iptables
-	systemctl stop iptables
-	systemctl stop firewalld
-	systemctl disable firewalld
-	setenforce 0
+```console
+	#systemctl disable iptables
+	#systemctl stop iptables
+	#systemctl stop firewalld
+	#systemctl disable firewalld
+	#setenforce 0
 ```
 
 # Préparation de l'environnament
 
 ```console
-	useradd geonuser
-	yum install httpd -y
-	usermod -g apache geonuser
-	usermod -a -G root geonuser
+	#useradd geonuser
+	#yum install httpd -y
+	#usermod -g apache geonuser
+	#usermod -a -G root geonuser
 ```
 
 >IMPORTANT il faut donner les droits de "traverser" à Apache et psql
